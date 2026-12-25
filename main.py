@@ -11,7 +11,7 @@ PARTS = [
     "took $48 ",
     "for $0, ",
     "killed the code, ",
-    "is not live.",
+    "and kept the receipt ",
 ]
 
 

@@ -7,7 +7,7 @@ PARTS = [
     "Hire me: ",
     "I robbed ",
     "our store ",
-    "customers ",
+    "with a 100%-off coupon, ",
     "still saw ",
     "the old site. ",
     "Uploaded ",

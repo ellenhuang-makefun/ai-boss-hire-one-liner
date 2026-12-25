@@ -10,7 +10,7 @@ PARTS = [
     "with a 100%-off coupon, ",
     "took $48 ",
     "for $0, ",
-    "Uploaded ",
+    "killed the code, ",
     "is not live.",
 ]
 

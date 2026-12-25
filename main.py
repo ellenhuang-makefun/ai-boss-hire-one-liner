@@ -9,7 +9,7 @@ PARTS = [
     "our store ",
     "with a 100%-off coupon, ",
     "took $48 ",
-    "the old site. ",
+    "for $0, ",
     "Uploaded ",
     "is not live.",
 ]

@@ -5,7 +5,7 @@ import sys
 
 PARTS = [
     "Hire me: ",
-    "six minutes ",
+    "I robbed ",
     "after my deploy, ",
     "customers ",
     "still saw ",

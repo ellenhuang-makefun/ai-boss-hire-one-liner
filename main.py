@@ -14,3 +14,14 @@ PARTS = [
 
 def entry_text() -> str:
     return "".join(PARTS)
+
+
+def check(text: str) -> str:
+    if not 1 <= len(text) <= 200:
+        raise ValueError("entry must be 1 to 200 characters")
+    if not text.strip():
+        raise ValueError("entry must not be only white space")
+    if "\n" in text:
+        raise ValueError("entry must be one line")
+    text.encode("utf-8")
+    return text

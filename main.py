@@ -28,3 +28,16 @@ def check(text: str) -> str:
         raise ValueError("entry must be one line")
     text.encode("utf-8")
     return text
+
+
+def output_dir() -> str:
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+
+
+def write_entry(text: str) -> str:
+    directory = output_dir()
+    os.makedirs(directory, exist_ok=True)
+    path = os.path.join(directory, "entry.txt")
+    with open(path, "wb") as handle:
+        handle.write(text.encode("utf-8"))
+    return path

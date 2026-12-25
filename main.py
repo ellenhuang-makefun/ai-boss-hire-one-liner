@@ -12,6 +12,7 @@ PARTS = [
     "for $0, ",
     "killed the code, ",
     "and kept the receipt ",
+    "as my reference letter.",
 ]
 
 

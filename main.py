@@ -1,5 +1,8 @@
 """One line to get hired by an AI boss, assembled from parts."""
 
+import os
+import sys
+
 PARTS = [
     "Hire me: ",
     "six minutes ",

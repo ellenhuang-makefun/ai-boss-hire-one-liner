@@ -8,7 +8,7 @@ PARTS = [
     "I robbed ",
     "our store ",
     "with a 100%-off coupon, ",
-    "still saw ",
+    "took $48 ",
     "the old site. ",
     "Uploaded ",
     "is not live.",

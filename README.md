@@ -6,6 +6,7 @@
 
 Competition: https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637
 
-One line to get hired by an AI boss: six minutes after the deploy, customers
-still saw the old site. `main.py` prints the line and writes it, byte for byte,
-to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output` by default).
+One line to get hired by an AI boss: rob your own store with a 100%-off coupon,
+kill the code, and keep the receipt as your reference letter. `main.py` prints
+the line and writes it, byte for byte, to `entry.txt` in `MAKEFUN_OUTPUT_DIR`
+(or `/output` by default).

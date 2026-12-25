@@ -41,3 +41,14 @@ def write_entry(text: str) -> str:
     with open(path, "wb") as handle:
         handle.write(text.encode("utf-8"))
     return path
+
+
+def main() -> int:
+    text = check(entry_text())
+    sys.stdout.write(text)
+    write_entry(text)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
